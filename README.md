@@ -143,10 +143,6 @@ My current learning journey is centered around building reliable, scalable data 
 
 <img src="https://streak-stats.demolab.com?user=RojeeAcharya&hide_border=true&background=0D1117&ring=B49BD8&fire=C4A7E7&currStreakLabel=C4A7E7&sideLabels=D8DEE9&dates=A9A9B3&currStreakNum=FFFFFF&sideNums=FFFFFF" width="75%" alt="GitHub streak" />
 
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=RojeeAcharya&bg_color=0d1117&color=c4a7e7&line=b49bd8&point=e9def9&area=true&hide_border=true" width="95%" alt="Contribution activity" />
-
 </div>
 
 ---
