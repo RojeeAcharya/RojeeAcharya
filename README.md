@@ -14,120 +14,147 @@
 
 ---
 
-## ✧ A little about me
 
-I'm a Computer Science senior at the University of North Texas with a minor in Mathematics. I'm passionate about data, intelligent systems, and exploring what's possible through technology.
 
-- 🎓 UNT Honors College | Class of 2027
-- 🏅 Dean's List — Fall 2025
+## 👩🏻‍💻 About Me
+
+I'm a Computer Science senior at the University of North Texas, 
+minoring in Mathematics and a member of the Honors College.
+
+My primary focus is Data Engineering, with additional interests 
+in machine learning, database systems, and quantum computing. 
+I enjoy understanding complex systems, solving meaningful 
+problems, and turning ideas into practical solutions.
+
+- 🎓 University of North Texas | Class of 2027
+- 🏅 Honors College
 - 💻 Aspiring Data Engineer
 - ⚛️ Undergraduate Researcher in Quantum Computing
 - 🤝 Peer Tutor — DC Pathways Program
 - 📍 Dallas–Fort Worth, Texas
 
-I enjoy understanding complex systems, solving meaningful problems, and turning ideas into practical solutions.
+## 🎯 Technical Focus
 
----
+- **Data Engineering:** Building reliable and scalable data 
+  systems, data pipelines, ETL/ELT processes, and data warehouses.
+- **AI & Machine Learning:** Exploring predictive modeling, 
+  deep learning, computer vision, and statistical analysis.
+- **Quantum Computing:** Exploring quantum algorithms, circuit 
+  design, quantum arithmetic, and computational simulations.
+- **Database Systems:** Database architecture, data modeling, 
+  query processing, and persistent storage.
 
-## ✧ Languages & tools
+## 🔬 Research
 
-<div align="center">
+**Undergraduate Researcher | University of North Texas**  
+Department of Electrical Engineering
 
-**Programming Languages**
+Conducting undergraduate research under the guidance of 
+Dr. Edgard Muñoz-Coreas, focusing on quantum computing through 
+literature review, circuit exploration, and preparation for 
+computational simulations.
 
-<img src="https://skillicons.dev/icons?i=python,cpp,c,js,mysql&theme=dark" alt="Programming languages" />
+**Research Areas:**
+- Quantum algorithms and circuit design
+- GHZ state preparation
+- Graph-based quantum circuit construction
+- Quantum arithmetic circuits
+- Qiskit-based simulations
 
-<br/>
+## 🚀 Featured Projects
 
-**Data, Software & Development**
+- **SQL Data Warehouse (In Progress):** Building a data 
+  warehouse from scratch, focusing on ETL processes, data 
+  transformation, dimensional modeling, and data integration.
+  *SQL · SQL Server · Data Warehousing*
 
-<img src="https://skillicons.dev/icons?i=sklearn,flask,html,css,git,github,linux,vscode&theme=dark&perline=8" alt="Development tools" />
+- **Key-Value Database Engine:** Implemented a custom 
+  database with persistent storage, append-only logging, 
+  and command-line database operations.
+  *Python · Database Systems · File I/O*
 
-<br/><br/>
+- **Intelligent Fire Recognition Using CNNs and Hyperparameter
+  Optimization:** Developed a convolutional neural network using 
+  a dataset of 1,112 images across four fire-related categories. 
+  Applied Optuna for hyperparameter optimization and compared 
+  baseline and optimized models on a held-out test set.
+  *Python · CNNs · Deep Learning · Optuna · Computer Vision*
 
-**Data Analysis & Research**
+- **Classification of High Healthcare Expenditure** (Team Project): 
+  Investigated whether physical activity and smoking habits 
+  improve healthcare expenditure classification using MEPS 
+  2023 data, feature engineering, and predictive modeling.
+  *Python · Pandas · NumPy · Scikit-learn*
 
-![NumPy](https://img.shields.io/badge/NumPy-E9DEF9?style=flat-square&logo=numpy&logoColor=38264D)
-![Pandas](https://img.shields.io/badge/Pandas-E9DEF9?style=flat-square&logo=pandas&logoColor=38264D)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-E9DEF9?style=flat-square)
-![Seaborn](https://img.shields.io/badge/Seaborn-E9DEF9?style=flat-square)
-![Qiskit](https://img.shields.io/badge/Qiskit-E9DEF9?style=flat-square&logo=qiskit&logoColor=38264D)
-![Pytest](https://img.shields.io/badge/Pytest-E9DEF9?style=flat-square&logo=pytest&logoColor=38264D)
-![Jupyter](https://img.shields.io/badge/Jupyter-E9DEF9?style=flat-square&logo=jupyter&logoColor=38264D)
+- **EaglePark Parking Simulator:** Developed a collaborative 
+  web-based campus parking simulation with backend development 
+  and automated testing, achieving approximately 98% application 
+  module test coverage.
+  *Python · Flask · JavaScript · Pytest*
 
-</div>
+- **Quantum Circuit Simulations:** Explored quantum circuit 
+  construction, GHZ state preparation, and graph-based 
+  approaches to quantum computing.
+  *Python · Qiskit · Quantum Computing*
 
----
+## 🛠️ Tech Stack
 
-## ✧ Things I've built
+**Programming Languages:** Python · SQL · C++ · C · JavaScript
 
-### 🗄️ Key-Value Database Engine
+**Databases & Data Engineering:** MySQL · SQL Server · 
+Database Design · Data Modeling · ETL/ELT
 
-A custom database implementing persistent storage, append-only logging, and command-line database operations.
+**Data Science & Analytics:** Pandas · NumPy · Matplotlib · 
+Seaborn · Jupyter Notebook · Statistical Analysis
 
-`Python` `Database Systems` `File I/O`
+**AI & Machine Learning:** Scikit-learn · CNNs · Deep Learning · 
+Computer Vision · Optuna · Hyperparameter Optimization
 
-### 📊 Healthcare Data Mining
+**Quantum Computing:** Qiskit · Quantum Circuit Design · 
+Quantum Simulations
 
-Predictive modeling using MEPS healthcare data, focusing on data preprocessing, feature engineering, classification, and comparative model evaluation.
+**Software Development:** Flask · REST APIs · HTML · CSS · Pytest
 
-`Python` `Pandas` `NumPy` `Scikit-learn`
+**Tools & Platforms:** Git · GitHub · Linux · VS Code
 
-### 🚗 EaglePark Parking Simulator
+## 💼 Experience
 
-A collaborative web-based campus parking simulation with backend development and automated testing, achieving approximately 98% application module test coverage.
+**Peer Tutor | University of North Texas**  
+DC Pathways Program
 
-`Flask` `JavaScript` `Pytest`
+Supporting students transitioning from Dallas College to UNT 
+through academic guidance, technical problem-solving, and 
+computer science learning.
 
-### ⚛️ Quantum Circuit Simulations
+**Peer Mentor | University of North Texas**
 
-Exploring quantum circuit construction, GHZ state preparation, and graph-based approaches to quantum computing.
+Supported introductory computer science students through 
+academic mentorship, programming assistance, and technical 
+learning.
 
-`Python` `Qiskit` `Quantum Computing`
-
----
-
-## ✧ Experience & research
-
-**Undergraduate Researcher**  
-University of North Texas · Electrical Engineering
-
-Exploring quantum computing under the guidance of Dr. Edgard Muñoz-Coreas through literature review, circuit exploration, and preparation for research simulations.
-
-**Peer Tutor**  
-University of North Texas · DC Pathways Program
-
-Supporting students transitioning from Dallas College to UNT through academic guidance and technical problem-solving.
-
-**Peer Mentor**  
-University of North Texas
-
-Supported introductory computer science students through academic mentorship and technical learning.
-
----
-
-## ✧ Education
+## 🎓 Education
 
 **University of North Texas**  
-B.S. in Computer Science  
-Minor in Mathematics · May 2027
-
-`Honors College` `Dean's List`
+Bachelor of Science in Computer Science  
+Minor in Mathematics  
+Honors College | Expected Graduation: May 2027
 
 **Dallas College**  
-Associate of Science · Computer Science Pathway
+Associate of Science — Computer Science
 
----
+## 📚 Currently Learning
 
-## ✧ Currently growing in
+My current learning journey is centered around building 
+reliable, scalable, and efficient data systems while 
+continuing to explore advanced computational technologies.
 
-My current learning journey is centered around building reliable, scalable data systems.
-
-- Advanced Python & SQL
-- Data pipelines & ETL/ELT
-- Data modeling & warehousing
-- Cloud computing — AWS & Azure
+- Advanced Python and SQL
+- Data pipelines and ETL/ELT
+- Dimensional modeling and data warehousing
+- Cloud computing — AWS and Azure
 - Distributed data processing
+- Data structures and algorithms
+- Advanced Qiskit and quantum algorithms
 
 ---
 
